@@ -109,9 +109,11 @@ Program se ovdje javlja samo da pročita koja je zadnja verzija; ne šalje nikak
 
 ## Za održavaoce
 
-Izdanje se ne pravi ručno. Oznaka `vX.Y.Z` na grani `main` izvornog repozitorija pokreće gradnju, koja ovdje objavi
-izdanje `vX.Y.Z` s datotekama `Booksmith-Setup-X.Y.Z.exe` i `Booksmith-Setup-X.Y.Z.exe.sha256` (treba tajna
-`IZDANJA_TOKEN` s pravom pisanja u ovaj repozitorij).
+Izdanje se ne pravi ručno. U izvornom repozitoriju se pokrene gradnja s verzijom (Actions → Windows → Run workflow,
+ili oznaka `vX.Y.Z` na grani `main`), koja ovdje objavi izdanje `vX.Y.Z` s datotekama `Booksmith-Setup-X.Y.Z.exe`
+i `Booksmith-Setup-X.Y.Z.exe.sha256` (treba tajna `IZDANJA_TOKEN` s pravom pisanja u ovaj repozitorij). Dok gradnja
+i probe na Windowsu traju, izdanje je nacrt; postaje **Latest** tek kad sve prođe. Postupak je u `docs/IZDANJA.md`
+izvornog repozitorija.
 
 Program uzima samo izdanje označeno kao **Latest**, i to ako:
 
